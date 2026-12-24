@@ -1,3 +1,5 @@
+[![TurboDocx SharePoint file picker SDK](./banner.png)](https://www.turbodocx.com)
+
 # Example SDK
 
 This package demonstrates a way to wrap and interact with the picker control. There is no requirement to use this wrapper, but it shows setting up and using the picker in a reusable way across solutions.
